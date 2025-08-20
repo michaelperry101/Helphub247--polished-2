@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HelpHub 24/7</title>
+  <link rel="icon" href="logo.png">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="carys.js"></script>
+</head>
+<body>
+  <header class="header">
+    <img src="logo.png" alt="HelpHub Logo" class="logo">
+    <nav>
+      <a href="#features">Features</a>
+      <a href="#pricing">Pricing</a>
+      <a href="terms.html">Terms</a>
+      <a href="privacy.html">Privacy</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h1>HelpHub 24/7</h1>
+    <p>Your AI-powered support assistant, available anytime.</p>
+    <button onclick="subscribe()">Subscribe for £9.99/month</button>
+  </section>
+
+  <section id="features" class="features">
+    <h2>Why Choose Us?</h2>
+    <ul>
+      <li>24/7 AI Assistant: Carys is always ready</li>
+      <li>Fast, reliable, and accurate support</li>
+      <li>Simple subscription with Stripe checkout</li>
+    </ul>
+  </section>
+
+  <section id="pricing" class="pricing">
+    <h2>Pricing</h2>
+    <p>Just <strong>£9.99/month</strong> for unlimited AI-powered support.</p>
+    <button onclick="subscribe()">Get Started</button>
+  </section>
+
+  <footer class="footer">
+    <p>© 2025 HelpHub24/7. All rights reserved.</p>
+    <p>Company No: [Add Later] | VAT: [Add Later]</p>
+    <a href="terms.html">Terms</a> | <a href="privacy.html">Privacy</a>
+  </footer>
+
+  <div id="carys-widget">
+    <button id="carys-toggle">💬 Chat with Carys</button>
+    <div id="carys-box" class="hidden">
+      <div id="carys-messages"></div>
+      <input type="text" id="carys-input" placeholder="Ask me anything..."/>
+    </div>
+  </div>
+</body>
+</html>
